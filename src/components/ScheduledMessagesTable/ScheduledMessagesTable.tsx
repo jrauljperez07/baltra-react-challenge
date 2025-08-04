@@ -69,10 +69,10 @@ export default function ScheduledMessagesTable() {
                     </thead>
                     <tbody>
                         {messages.map(msg => (
-                            <tr key={msg.id} className="border-b hover:bg-gray-50 transition text-center align-middle">
+                            <tr key={msg.id} className="border-b hover:bg-gray-50 transition align-middle">
                                 <td className="py-3 px-4 max-w-sm truncate text-gray-800">{msg.content}</td>
-                                <td className="py-3 px-4 text-gray-600">{msg.scheduledTime}</td>
-                                <td className="py-3 px-4">
+                                <td className="py-3 px-4 text-center text-gray-600">{msg.scheduledTime}</td>
+                                <td className="py-3 px-4 text-center">
                                     <div className="flex flex-wrap justify-center gap-1">
                                         {msg.groups.map(g => (
                                             <span
@@ -84,7 +84,7 @@ export default function ScheduledMessagesTable() {
                                         ))}
                                     </div>
                                 </td>
-                                <td className="py-3 px-4">
+                                <td className="py-3 px-4 text-center">
                                     <span
                                         className={`text-xs font-semibold px-3 py-0.5 rounded-full uppercase ${statusStyles[msg.status] || 'bg-gray-200 text-gray-700'}`}
                                     >

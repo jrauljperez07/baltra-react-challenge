@@ -1,4 +1,3 @@
-// src/api/groupService.ts
 import { API_BASE_URL } from '@src/config/env'
 import { WhatsAppGroup } from '@src/types'
 
